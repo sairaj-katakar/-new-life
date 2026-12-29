@@ -29,14 +29,6 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
 
-        <p className="mt-4 text-sm text-body-text">
-          Last Updated: December 29, 2026
-        </p>
-
-        <p className="mt-4 text-sm font-medium text-primary">
-          Draft for demonstration — Pending official approval.
-        </p>
-
         <hr className="my-8 border-border" />
 
         {/* Privacy Policy Content */}

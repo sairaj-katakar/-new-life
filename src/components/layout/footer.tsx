@@ -379,6 +379,22 @@ export function Footer() {
               All rights reserved.
             </p>
 
+            <Link
+            href="/privacy-policy"
+            className="
+                inline-flex items-center gap-2
+                rounded-md text-sm font-medium
+                text-body-text
+                transition-colors duration-300
+                hover:text-primary
+                focus-visible:outline-2
+                focus-visible:outline-offset-4
+                focus-visible:outline-ring
+            "
+            >
+            Privacy Policy
+            </Link>
+
             <p className="mt-1 text-xs text-muted">
               Group Financial Management Platform
             </p>

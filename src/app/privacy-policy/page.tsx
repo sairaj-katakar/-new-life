@@ -1,188 +1,276 @@
+
 import type { Metadata } from "next";
-import Link from "next/link";
+
+import {
+  ShieldCheck,
+  Mail,
+  Phone,
+  MapPin,
+  ArrowLeft,
+} from "lucide-react";
+
+import {
+  Container,
+  Button,
+} from "@/components/ui";
+
+import { PageHero } from "@/components/shared";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy of the New Life platform.",
+
+  description:
+    "Learn about privacy practices associated with the New Life informational website and its enquiry features.",
+
   robots: {
     index: false,
     follow: true,
   },
 };
 
+const privacySections = [
+  {
+    title: "Introduction",
+    paragraphs: [
+      "This Privacy Policy describes the proposed privacy practices associated with the New Life informational website.",
+      "New Life is a group financial management platform designed to support group administration, financial transactions, loans, reports, ledgers and other financial management activities.",
+      "This policy concerns the informational website. Separate privacy terms may apply to the Web Admin Panel and Mobile Application.",
+    ],
+  },
+  {
+    title: "Information You Provide",
+    paragraphs: [
+      "The website enquiry form allows visitors to enter their name, email address, phone number, organization, enquiry category and message.",
+      "The enquiry form prepares information locally in the browser and does not automatically submit the information to a website database.",
+      "When you choose to open and send an email, the information you include may be received by the enquiry recipient.",
+    ],
+  },
+  {
+    title: "Use of Information",
+    paragraphs: [
+      "Information voluntarily provided through email or other communication channels may be used to respond to enquiries, provide product information and communicate about New Life platform requirements.",
+      "Visitors should avoid including confidential financial information, passwords, banking credentials or sensitive account information in general enquiries.",
+    ],
+  },
+  {
+    title: "Cookies and Local Storage",
+    paragraphs: [
+      "The website uses browser storage to remember your selected light or dark appearance preference.",
+      "Your browser may allow you to manage or clear locally stored website preferences.",
+      "Website hosting services and third-party services may process technical information according to their respective privacy practices.",
+    ],
+  },
+  {
+    title: "Third-Party Services",
+    paragraphs: [
+      "The website provides links to external services, including WhatsApp, Google Maps and email applications.",
+      "When you choose to use these services, your interaction may be governed by their respective privacy policies and terms.",
+      "The embedded Google Map is loaded when you select the map-loading option. Loading the map establishes a connection with Google Maps.",
+    ],
+  },
+  {
+    title: "Information Security",
+    paragraphs: [
+      "Visitors should exercise appropriate care when sharing personal or financial information through online communication channels.",
+      "No method of internet transmission or electronic storage can be guaranteed to be completely secure.",
+    ],
+  },
+  {
+    title: "Information Retention",
+    paragraphs: [
+      "The website enquiry form does not maintain a server-side enquiry database.",
+      "Information sent through email or external communication services may be retained according to the applicable communication and service-provider practices.",
+    ],
+  },
+  {
+    title: "Your Privacy Choices",
+    paragraphs: [
+      "You may choose whether to provide optional enquiry information or use external communication services.",
+      "You may contact the listed enquiry address to ask questions about information you have voluntarily provided.",
+      "Applicable privacy rights may depend on your location and relevant legal requirements.",
+    ],
+  },
+  {
+    title: "Changes to This Privacy Policy",
+    paragraphs: [
+      "This Privacy Policy may be updated to reflect changes to website functionality, communication services and applicable privacy requirements.",
+      "Visitors are encouraged to review this page periodically.",
+    ],
+  },
+];
+
 export default function PrivacyPolicyPage() {
   return (
-    <section className="min-h-screen bg-background py-12 sm:py-16">
-      <div className="mx-auto max-w-4xl px-5 sm:px-8">
+    <>
 
-        {/* Breadcrumb */}
-        <div className="mb-8 text-sm text-body-text">
-          <Link href="/" className="hover:text-primary">
-            Home
-          </Link>
-          <span className="mx-2">/</span>
-          <span className="text-primary">Privacy Policy</span>
-        </div>
+      {/* Privacy Policy Hero */}
 
-        {/* Page Heading */}
-        <h1 className="font-heading text-4xl font-bold text-heading sm:text-5xl">
-          Privacy Policy
-        </h1>
+      <PageHero
+        breadcrumbs={[
+          {
+            label: "Privacy Policy",
+          },
+        ]}
+        eyebrow="PRIVACY AND INFORMATION"
+        title="Privacy Policy."
+        highlightedTitle="Your Information Matters."
+        description="Learn about the privacy practices associated with the New Life informational website and its communication features."
+        icon={
+          <ShieldCheck
+            size={42}
+            strokeWidth={1.7}
+            aria-hidden="true"
+          />
+        }
+      />
 
-        <hr className="my-8 border-border" />
+      {/* Privacy Policy Content */}
 
-        {/* Privacy Policy Content */}
-        <div className="space-y-8 text-base leading-8 text-body-text">
+      <section className="section-padding bg-background">
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              1. Introduction
-            </h2>
-            <p>
-              New Life is a centralized group financial management
-              platform designed to simplify group administration,
-              loan management, financial transactions, reporting
-              and other financial activities. This draft Privacy
-              Policy outlines the proposed information-handling
-              practices of the New Life platform.
-            </p>
-          </section>
+        <Container>
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              2. Information We May Collect
-            </h2>
-            <p>
-              Depending on the services provided, the platform
-              may collect the following information:
-            </p>
+          <article className="mx-auto max-w-4xl rounded-[28px] border border-border bg-surface p-6 shadow-card sm:p-10 lg:p-12">
 
-            <ul className="mt-3 list-disc space-y-1 pl-6">
-              <li>Name and contact information.</li>
-              <li>User account and group information.</li>
-              <li>Sanga Loan and Bank Loan information.</li>
-              <li>Financial transactions and records.</li>
-              <li>Donation and scholarship information.</li>
-              <li>Device and browser information.</li>
-            </ul>
-          </section>
+            <div className="mb-8 border-b border-border pb-6">
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              3. How We May Use Information
-            </h2>
-            <p>
-              Information may be used to support the operation
-              and administration of the New Life platform.
-            </p>
+              <p className="text-sm font-semibold text-primary">
+                Last Updated: December 30, 2026
+              </p>
 
-            <ul className="mt-3 list-disc space-y-1 pl-6">
-              <li>Manage groups and financial activities.</li>
-              <li>Manage loans and financial transactions.</li>
-              <li>Maintain reports and ledgers.</li>
-              <li>Manage donations, scholarships and certificates.</li>
-              <li>Support profit-sharing activities.</li>
-              <li>Improve platform functionality.</li>
-            </ul>
-          </section>
+              <p className="mt-4 rounded-xl border border-border bg-surface-secondary p-4 text-sm leading-7 text-body-text">
+                Draft website privacy notice.
+                This document is subject to review
+                before final publication.
+              </p>
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              4. Data Security
-            </h2>
-            <p>
-              Protecting personal and financial information is
-              an important consideration for New Life. Details
-              regarding the security measures implemented by
-              the platform will be included in the approved
-              Privacy Policy.
-            </p>
-          </section>
+            </div>
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              5. Information Sharing
-            </h2>
-            <p>
-              Information may be shared with authorized parties
-              or service providers where necessary and legally
-              permitted. Specific information-sharing practices
-              are subject to official confirmation.
-            </p>
-          </section>
+            <div className="space-y-9">
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              6. Cookies and Local Storage
-            </h2>
-            <p>
-              The New Life website uses local storage to remember
-              user preferences, such as light and dark mode.
-              Additional cookie and tracking practices, if
-              applicable, will be described in the final policy.
-            </p>
-          </section>
+              {privacySections.map((section, index) => (
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              7. Data Retention
-            </h2>
-            <p>
-              Information retention periods may depend on
-              operational requirements and applicable legal
-              obligations. Specific retention and deletion
-              procedures will be confirmed in the final policy.
-            </p>
-          </section>
+                <section key={section.title}>
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              8. User Rights
-            </h2>
-            <p>
-              Subject to applicable laws, users may have the
-              right to access, correct or request deletion of
-              their personal information. The applicable
-              procedures will be provided in the approved policy.
-            </p>
-          </section>
+                  <h2 className="font-heading text-xl font-extrabold text-heading sm:text-2xl">
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              9. Changes to This Privacy Policy
-            </h2>
-            <p>
-              This Privacy Policy may be updated to reflect
-              changes in platform functionality, information
-              handling practices and applicable legal requirements.
-            </p>
-          </section>
+                    {index + 1}. {section.title}
 
-          <section>
-            <h2 className="mb-3 text-xl font-bold text-heading">
-              10. Contact Us
-            </h2>
-            <p>
-              For questions or concerns regarding this Privacy
-              Policy, please contact the New Life administration.
-              Official contact details will be provided after
-              confirmation.
-            </p>
-          </section>
+                  </h2>
 
-        </div>
+                  <div className="mt-4 space-y-3">
 
-        <hr className="my-8 border-border" />
+                    {section.paragraphs.map((paragraph) => (
 
-        {/* Return to Homepage */}
-        <Link
-          href="/"
-          className="inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground transition-colors hover:bg-primary-hover"
-        >
-          Back to Home
-        </Link>
+                      <p
+                        key={paragraph}
+                        className="text-sm leading-8 text-body-text sm:text-base"
+                      >
+                        {paragraph}
+                      </p>
 
-      </div>
-    </section>
+                    ))}
+
+                  </div>
+
+                </section>
+
+              ))}
+
+              {/* Contact Information */}
+
+              <section>
+
+                <h2 className="font-heading text-xl font-extrabold text-heading sm:text-2xl">
+                  10. Contact Us
+                </h2>
+
+                <p className="mt-4 text-sm leading-8 text-body-text sm:text-base">
+                  For questions regarding this Privacy
+                  Policy or the New Life website,
+                  please contact us using the following
+                  information.
+                </p>
+
+                <div className="mt-6 space-y-4 rounded-2xl border border-border bg-surface-secondary p-5 sm:p-6">
+
+                  <a
+                    href="mailto:sairajkatkar2005@gmail.com"
+                    className="flex items-start gap-3 text-sm font-medium text-primary hover:underline"
+                  >
+
+                    <Mail
+                      size={20}
+                      className="shrink-0"
+                      aria-hidden="true"
+                    />
+
+                    <span className="min-w-0 wrap-break-word">
+                      sairajkatkar2005@gmail.com
+                    </span>
+
+                  </a>
+
+                  <a
+                    href="tel:+917083232531"
+                    className="flex items-center gap-3 text-sm font-medium text-primary hover:underline"
+                  >
+
+                    <Phone
+                      size={20}
+                      className="shrink-0"
+                      aria-hidden="true"
+                    />
+
+                    +91 70832 32531
+
+                  </a>
+
+                  <div className="flex items-start gap-3 text-sm text-body-text">
+
+                    <MapPin
+                      size={20}
+                      className="shrink-0 text-primary"
+                      aria-hidden="true"
+                    />
+
+                    Bengaluru, Karnataka, India
+
+                  </div>
+
+                </div>
+
+              </section>
+
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-4 border-t border-border pt-7">
+
+              <Button
+                href="/"
+                variant="secondary"
+                leftIcon={
+                  <ArrowLeft
+                    size={18}
+                    aria-hidden="true"
+                  />
+                }
+              >
+                Back to Home
+              </Button>
+
+              <Button href="/contact">
+                Contact Us
+              </Button>
+
+            </div>
+
+          </article>
+
+        </Container>
+
+      </section>
+
+    </>
   );
 }

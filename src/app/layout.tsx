@@ -3,26 +3,81 @@ import type { Metadata } from "next";
 
 import { inter, jakarta } from "@/lib/fonts";
 
-import { ThemeProvider } from
-  "@/components/providers/theme-provider";
+import {
+  ThemeProvider,
+} from "@/components/providers/theme-provider";
 
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 
+import {
+  siteConfig,
+  getSiteUrl,
+} from "@/constants/site";
+
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: {
-    default:
-      "New Life | Group Financial Management Platform",
+const siteUrl = getSiteUrl();
 
+export const metadata: Metadata = {
+  ...(siteUrl
+    ? {
+        metadataBase: siteUrl,
+      }
+    : {}),
+
+  title: {
+    default: siteConfig.title,
     template: "%s | New Life",
   },
 
-  description:
-    "New Life is a centralized group financial management platform designed to simplify Sanga Loans, Bank Loans, financial transactions, reports, ledgers, donations, scholarships, certificates and profit sharing.",
+  description: siteConfig.description,
 
-  applicationName: "New Life",
+  applicationName: siteConfig.name,
+
+  keywords: [...siteConfig.keywords],
+
+  authors: [
+    {
+      name: "New Life",
+    },
+  ],
+
+  creator: "New Life",
+
+  publisher: "New Life",
+
+  category: "Financial Management",
+
+  icons: {
+    icon: "/images/brand/logo.png",
+    apple: "/images/brand/logo.png",
+  },
+
+  openGraph: {
+    title: siteConfig.title,
+    description: siteConfig.description,
+    siteName: siteConfig.name,
+    locale: siteConfig.locale,
+    type: "website",
+
+    ...(siteUrl
+      ? {
+          url: siteUrl,
+        }
+      : {}),
+  },
+
+  twitter: {
+    card: "summary",
+    title: siteConfig.title,
+    description: siteConfig.description,
+  },
+
+  robots: {
+    index: Boolean(siteUrl),
+    follow: Boolean(siteUrl),
+  },
 };
 
 export default function RootLayout({
@@ -35,38 +90,29 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
     >
+
       <body
-        className={`
-          ${inter.variable}
-          ${jakarta.variable}
-          antialiased
-        `}
+        className={`${inter.variable} ${jakarta.variable} antialiased`}
       >
+
         <ThemeProvider>
 
           {/* Accessibility Skip Link */}
 
           <a
             href="#main-content"
-            className="
-              sr-only z-[100]
-              rounded-lg bg-primary
-              px-5 py-3
-              font-semibold
-              text-primary-foreground
-              focus:not-sr-only
-              focus:fixed
-              focus:left-4 focus:top-4
-            "
+            className="sr-only z-[100] rounded-lg bg-primary px-5 py-3 font-semibold text-primary-foreground focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
           >
             Skip to main content
           </a>
 
-          {/* Global Website Layout */}
-
           <div className="flex min-h-screen flex-col">
 
+            {/* Global Header */}
+
             <Header />
+
+            {/* Page Content */}
 
             <main
               id="main-content"
@@ -76,12 +122,16 @@ export default function RootLayout({
               {children}
             </main>
 
+            {/* Global Footer */}
+
             <Footer />
 
           </div>
 
         </ThemeProvider>
+
       </body>
+
     </html>
   );
 }

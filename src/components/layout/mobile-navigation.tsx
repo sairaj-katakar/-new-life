@@ -362,7 +362,7 @@ export function MobileNavigation() {
                   "
                 >
                   <Button
-                    href="/#features"
+                    href="/features"
                     fullWidth
                     size="lg"
                     onClick={closeMenu}

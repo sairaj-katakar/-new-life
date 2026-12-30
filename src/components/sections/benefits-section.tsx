@@ -294,7 +294,7 @@ export function BenefitsSection() {
                 <div className="mt-8">
 
                   <Button
-                    href="/#overview"
+                    href="/about"
                     variant="accent"
                     size="lg"
                     rightIcon={
@@ -678,7 +678,7 @@ export function BenefitsSection() {
                 <MagneticButton>
 
                   <Button
-                    href="/#features"
+                    href="/features"
                     rightIcon={
                       <ArrowUpRight
                         size={18}
@@ -692,7 +692,7 @@ export function BenefitsSection() {
                 </MagneticButton>
 
                 <Button
-                  href="/#how-it-works"
+                  href="/how-it-works"
                   variant="secondary"
                   leftIcon={
                     <Layers

@@ -269,7 +269,7 @@ export function OverviewSection() {
               <div className="mt-7">
 
                 <Button
-                  href="/#features"
+                  href="/features"
                   size="lg"
                   rightIcon={
                     <ArrowRight

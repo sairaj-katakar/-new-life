@@ -28,7 +28,7 @@ const platformOptions = [
     title: "Web Admin Panel",
     description:
       "Explore centralized group administration and financial management through the Web Admin Panel.",
-    href: "/#web-admin",
+    href: "/web-admin",
     buttonText: "Explore Web Admin",
   },
   {
@@ -36,7 +36,7 @@ const platformOptions = [
     title: "Mobile Application",
     description:
       "Discover group financial management capabilities through the New Life Mobile Application.",
-    href: "/#mobile-app",
+    href: "/mobile-app",
     buttonText: "Explore Mobile App",
   },
 ];

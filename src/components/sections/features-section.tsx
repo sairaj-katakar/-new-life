@@ -706,7 +706,7 @@ export function FeaturesSection() {
             <div className="flex shrink-0 flex-wrap gap-3">
 
               <Button
-                href="/#web-admin"
+                href="/web-admin"
                 variant="primary"
                 rightIcon={
                   <ArrowRight
@@ -719,7 +719,7 @@ export function FeaturesSection() {
               </Button>
 
               <Button
-                href="/#mobile-app"
+                href="/mobile-app"
                 variant="secondary"
                 leftIcon={
                   <Smartphone

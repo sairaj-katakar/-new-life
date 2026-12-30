@@ -13,40 +13,41 @@ export const navigationItems: NavigationItem[] = [
   },
   {
     label: "About",
-    href: "/#overview",
+    href: "/about",
   },
   {
     label: "Features",
-    href: "/#features",
+    href: "/features",
   },
   {
     label: "Platforms",
-    href: "/#overview",
+    href: "/web-admin",
+
     children: [
       {
         label: "Web Admin Panel",
-        href: "/#web-admin",
+        href: "/web-admin",
         description:
-          "Centralized group and financial administration.",
+          "Centralized group administration and financial management.",
       },
       {
         label: "Mobile Application",
-        href: "/#mobile-app",
+        href: "/mobile-app",
         description:
-          "Manage financial activities on the go.",
+          "Manage group financial activities through the mobile application.",
       },
     ],
   },
   {
     label: "How It Works",
-    href: "/#how-it-works",
+    href: "/how-it-works",
   },
   {
     label: "Benefits",
-    href: "/#benefits",
+    href: "/benefits",
   },
   {
     label: "Contact",
-    href: "/#contact",
+    href: "/contact",
   },
 ];

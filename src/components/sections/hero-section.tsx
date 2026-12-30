@@ -148,7 +148,7 @@ export function HeroSection() {
                 <MagneticButton>
 
                   <Button
-                    href="/#features"
+                    href="/features"
                     size="lg"
                     rightIcon={
                       <ArrowUpRight
@@ -163,7 +163,7 @@ export function HeroSection() {
                 </MagneticButton>
 
                 <Button
-                  href="/#how-it-works"
+                  href="/how-it-works"
                   variant="secondary"
                   size="lg"
                   rightIcon={

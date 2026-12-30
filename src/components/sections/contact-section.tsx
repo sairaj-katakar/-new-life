@@ -34,7 +34,7 @@ const platformLinks = [
     title: "Web Admin Panel",
     description:
       "Explore centralized group administration, loan management and financial operations.",
-    href: "/#web-admin",
+    href: "/web-admin",
     buttonText: "Explore Web Admin",
   },
   {
@@ -42,7 +42,7 @@ const platformLinks = [
     title: "Mobile Application",
     description:
       "Discover group financial management capabilities through a mobile interface.",
-    href: "/#mobile-app",
+    href: "/mobile-app",
     buttonText: "Explore Mobile App",
   },
 ];
@@ -369,7 +369,7 @@ export function ContactSection() {
                 <MagneticButton className="w-full sm:w-auto">
 
                   <Button
-                    href="/#overview"
+                    href="/about"
                     variant="accent"
                     size="lg"
                     className="w-full sm:w-auto"
@@ -386,7 +386,7 @@ export function ContactSection() {
                 </MagneticButton>
 
                 <Button
-                  href="/#features"
+                  href="/features"
                   variant="secondary"
                   size="lg"
                   className="
@@ -657,7 +657,7 @@ export function ContactSection() {
             </div>
 
             <Button
-              href="/#faq"
+              href="/faq"
               variant="secondary"
               className="shrink-0"
               rightIcon={

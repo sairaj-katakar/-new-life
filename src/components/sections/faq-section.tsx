@@ -31,25 +31,25 @@ const quickLinks = [
     icon: Layers,
     title: "Financial Capabilities",
     description: "Explore all platform features.",
-    href: "/#features",
+    href: "/features",
   },
   {
     icon: Monitor,
     title: "Web Admin Panel",
     description: "Explore centralized administration.",
-    href: "/#web-admin",
+    href: "/web-admin",
   },
   {
     icon: Smartphone,
     title: "Mobile Application",
     description: "Explore mobile financial management.",
-    href: "/#mobile-app",
+    href: "/mobile-app",
   },
   {
     icon: BookOpen,
     title: "How It Works",
     description: "Understand the platform workflow.",
-    href: "/#how-it-works",
+    href: "/how-it-works",
   },
 ];
 
@@ -241,7 +241,7 @@ export function FAQSection() {
                 <div className="mt-7">
 
                   <Button
-                    href="/#overview"
+                    href="/about"
                     variant="accent"
                     rightIcon={
                       <ArrowRight

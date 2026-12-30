@@ -263,7 +263,7 @@ export function WebAdminSection() {
                 <MagneticButton>
 
                   <Button
-                    href="/#features"
+                    href="/features"
                     size="lg"
                     rightIcon={
                       <ArrowRight
@@ -406,7 +406,7 @@ export function WebAdminSection() {
             </div>
 
             <Button
-              href="/#mobile-app"
+              href="/mobile-app"
               variant="secondary"
               rightIcon={
                 <ArrowRight

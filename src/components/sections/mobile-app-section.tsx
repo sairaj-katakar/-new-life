@@ -410,7 +410,7 @@ export function MobileAppSection() {
                 <MagneticButton>
 
                   <Button
-                    href="/#features"
+                    href="/features"
                     size="lg"
                     rightIcon={
                       <ArrowRight
@@ -509,7 +509,7 @@ export function MobileAppSection() {
               </div>
 
               <Button
-                href="/#web-admin"
+                href="/web-admin"
                 variant="secondary"
                 className="shrink-0"
                 leftIcon={

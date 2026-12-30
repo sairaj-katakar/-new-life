@@ -9,9 +9,9 @@ import {
   House,
   LayoutGrid,
   UserRound,
-  Layers,
 } from "lucide-react";
 
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 const mobileModules = [
@@ -55,23 +55,26 @@ export function MobilePreview({
       {/* Mobile Header */}
 
       <div className="bg-primary px-3 pb-5 pt-8">
-        <div className="flex items-center gap-2">
 
-          <Layers
-            size={17}
-            className="text-primary-foreground"
-            aria-hidden="true"
-          />
+        {/* Official New Life Logo */}
 
-          <p
+        <div className="flex items-center">
+          <div
             className="
-              text-sm font-bold
-              text-primary-foreground
+              relative h-12 w-14
+              shrink-0 overflow-hidden
+              rounded-lg bg-white
             "
           >
-            New Life
-          </p>
-
+            <Image
+              src="/images/brand/logo.png"
+              alt="New Life Logo"
+              fill
+              unoptimized
+              sizes="56px"
+              className="object-contain p-1"
+            />
+          </div>
         </div>
 
         <p
@@ -91,6 +94,7 @@ export function MobilePreview({
         >
           Your Group Platform
         </p>
+
       </div>
 
       {/* Mobile Content */}
@@ -176,6 +180,8 @@ export function MobilePreview({
           );
         })}
       </div>
+
+      {/* Mobile Preview Caption */}
 
       <figcaption
         className="

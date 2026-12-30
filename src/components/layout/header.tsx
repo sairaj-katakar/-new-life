@@ -39,7 +39,7 @@ export function Header() {
 
           <div className="hidden 2xl:block">
             <Button
-              href="/#features"
+              href="/features"
               size="sm"
               rightIcon={
                 <ArrowUpRight

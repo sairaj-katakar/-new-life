@@ -117,7 +117,7 @@ export function Footer() {
             <div className="shrink-0">
 
               <Button
-                href="/#features"
+                href="/features"
                 size="lg"
                 rightIcon={
                   <ArrowUpRight
